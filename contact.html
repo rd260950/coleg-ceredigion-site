@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+</head>
+
+
+<body class="bg-black">
+    <nav class="absolute top-4 left-0 right-0 z-50 px-4">
+        <div class="max-w-6xl mx-auto bg-black/50 rounded-2xl flex items-stretch overflow-hidden h-24 shadow-2xl">
+
+            <div class="flex items-center space-x-4 px-6 flex-1">
+                <div class="flex space-x-0">
+                           <img class="w-20 h-20" src="assets/logos/coleg_ceredigion_logo.png" alt="Coleg Ceredigion Logo">
+                    </a>
+                    <a href="index.html">
+                        <img class="w-20 h-20" src="assets/logos/department_logo.png" alt="Department Logo">
+                    </a>
+                </div>
+                <div class="leading-tight text-gray-200 uppercase font-bold text-xl">
+                    Coleg Ceredigion<br>Construction
+                </div>
+            </div>
+
+            <div class="w-1 h-full bg-white/70 -skew-x-[20deg] border-x-2 border-gray-300 mx-4"></div>
+
+            <div class="flex items-center justify-around flex-1 px-4">
+                <a href="index.html"
+                    class="text-gray-200 font-semibold hover:text-yellow-500 transition-colors">Home</a>
+                <a href="courses.html"
+                    class="text-gray-200  font-semibold hover:text-yellow-500 transition-colors">Courses</a>
+                <a href="testimonials.html"
+                    class="text-gray-200 font-semibold hover:text-yellow-500 transition-colors">Testimonials</a>
+                <a href="app.html" class="text-gray-200 font-semibold hover:text-yellow-500 transition-colors">The
+                    App</a>
+                <a href="contact.html"
+                    class="text-yellow-400 font-semibold hover:text-yellow-500 transition-colors">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="bg-neutral-primary pt-32 pb-4">
+        <div
+            class="max-w-6xl mx-auto bg-black/50 rounded-2xl flex items-center overflow-hidden h-auto min-h-24 shadow-2xl p-8">
+
+            <dl class="max-w-md text-heading divide-y divide-default">
+                <div class="flex flex-col pb-3">
+                    <dt class="mb-1 text-yellow-400 text-body">Email address</dt>
+                    <dd class="text-lg text-white font-medium">admissions@colegsirgar.ac.uk</dd>
+                </div>
+                <div class="flex flex-col py-3">
+                    <dt class="mb-1 text-yellow-400 text-body">Campus address</dt>
+                    <dd class="text-lg text-white font-medium">Cardigan Campus, Park Place,Cardigan, Ceredigion, SA43
+                        1AB</dd>
+                </div>
+                <div class="flex flex-col pt-3">
+                    <dt class="mb-1 text-yellow-400 text-body">Campus phone number</dt>
+                    <dd class="text-lg text-white font-medium">01239 612 032</dd>
+                </div>
+            </dl>
+
+        </div>
+    </section>
+
+    <section class="bg-neutral-primary pb-4 px-4">
+        <div
+            class="max-w-6xl mx-auto bg-black/50 rounded-2xl flex flex-col md:flex-row items-start md:items-center gap-8 overflow-hidden h-auto min-h-24 shadow-2xl p-8 md:p-12">
+
+            <div class="leading-tight text-yellow-400 font-bold text-2xl md:w-1/3">
+                Or send us <br class="hidden md:block"> a message:
+            </div>
+
+            <form class="w-full md:max-w-2xl flex-grow">
+                <div class="grid md:grid-cols-2 md:gap-6">
+                    <div class="relative z-0 w-full mb-6 group">
+                        <input type="text" name="floating_first_name" id="floating_first_name"
+                            class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent text-white border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer"
+                            placeholder=" " required />
+                        <label for="floating_first_name"
+                            class="absolute text-sm text-body duration-300 text-yellow-500 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Your
+                            name</label>
+                    </div>
+                    <div class="relative z-0 w-full mb-6 group">
+                        <input type="email" name="floating_email" id="floating_email"
+                            class="block py-2.5 px-0 w-full text-white text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer"
+                            placeholder=" " required />
+                        <label for="floating_email"
+                            class="absolute text-sm text-body duration-300 transform text-yellow-500 -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Email
+                            address</label>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-1 md:gap-6">
+                    <div class="relative z-0 w-full mb-6 group">
+                        <input type="tel" name="floating_phone" id="floating_phone"
+                            class="block py-2.5 px-0 w-full text-sm text-heading text-white bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer"
+                            placeholder=" " required />
+                        <label for="floating_phone"
+                            class="absolute text-sm text-body duration-300 transform text-yellow-500 -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Phone
+                            number</label>
+                    </div>
+                </div>
+
+                <div class="relative z-0 w-full mb-8 group">
+                    <textarea name="message" id="message" rows="3"
+                        class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent text-white border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer resize-none"
+                        placeholder=" " required></textarea>
+                    <label for="message"
+                        class="absolute text-sm text-body duration-300 transform text-yellow-500 -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">How
+                        can we help?</label>
+                </div>
+
+                <button type="submit"
+                    class="w-full md:w-auto text-yellow-400 bg-gray-700/50 hover:bg-gray-600 border border-yellow-400/20 hover:border-yellow-400 focus:ring-4 focus:ring-yellow-400/30 font-bold rounded-lg text-sm px-8 py-3 transition-all duration-200">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+
+    <!-- Navbar from Flowbite CSS adapted into section myself -->
+    <section class="bg-neutral-primary pb-4">
+        <div
+            class="max-w-6xl mx-auto bg-black/50 rounded-2xl flex items-center overflow-hidden h-auto min-h-24 shadow-2xl p-8">
+            <div class="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
+                <div class="md:flex md:justify-between">
+                    <div class="mb-6 md:mb-0">
+                        <a href="index.html" class="flex items-center">
+                            <img src="assets/logos/coleg_ceredigion_logo.png" class="h-15 me-3"
+                                alt="Coleg Ceredigion Logo" />
+                            <img src="assets/logos/department_logo.png" class="h-15 me-3" alt="Department Logo" />
+                            <div class="leading-tight text-gray-200 uppercase font-bold text-xl">
+                                Coleg Ceredigion<br>Construction
+                            </div>
+                        </a>
+                    </div>
+                    <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-3">
+                        <!-- <div>
+                            <h2 class="mb-6 text-sm text-yellow-400 font-semibold text-heading uppercase">Resources</h2>
+                            <ul class="text-body font-medium">
+                                <li class="mb-4">
+                                    <a href="https://flowbite.com/" class="hover:underline text-white">Flowbite</a>
+                                </li>
+                                <li class="mb-4">
+                                    <a href="https://flowbite.com/" class="hover:underline text-white">Flowbite</a>
+                                </li>
+                                <li class="mb-4">
+                                    <a href="https://flowbite.com/" class="hover:underline text-white">Flowbite</a>
+                                </li>
+                                <li class="mb-4">
+                                    <a href="https://flowbite.com/" class="hover:underline text-white">Flowbite</a>
+                                </li>
+                                <li class="mb-4">
+                                    <a href="https://flowbite.com/" class="hover:underline text-white">Flowbite</a>
+                                </li>
+                            </ul>
+                        </div> -->
+                        <!-- <div>
+                            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Follow us</h2>
+                            <ul class="text-body font-medium">
+                                <li class="mb-4">
+                                    <a href="https://github.com/themesberg/flowbite" class="hover:underline ">Github</a>
+                                </li>
+                                <li>
+                                    <a href="https://discord.gg/4eeurUVvTy" class="hover:underline">Discord</a>
+                                </li>
+                            </ul>
+                        </div> -->
+                        <!-- <div>
+                            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Legal</h2>
+                            <ul class="text-body font-medium">
+                                <li class="mb-4">
+                                    <a href="#" class="hover:underline">Privacy Policy</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="hover:underline">Terms &amp; Conditions</a>
+                                </li>
+                            </ul>
+                        </div> -->
+                    </div>
+                </div>
+                <hr class="my-6 border-default sm:mx-auto lg:my-8" />
+                <div class="sm:flex sm:items-center sm:justify-between">
+                    <span class="text-sm text-white text-body sm:text-center">© 2026 <a href="index.html"
+                            class="hover:underline">Coleg Ceredigion</a>. All Rights Reserved.
+                    </span>
+                    <div class="flex mt-4 sm:justify-center sm:mt-0">
+                        <a href="https://www.facebook.com/Colegsirgarandceredigion/" class="text-body hover:text-heading">
+                            <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24"
+                                height="24" fill="white" viewBox="0 0 24 24">
+                                <path fill-rule="evenodd"
+                                    d="M13.135 6H15V3h-1.865a4.147 4.147 0 0 0-4.142 4.142V9H7v3h2v9.938h3V12h2.021l.592-3H12V6.591A.6.6 0 0 1 12.592 6h.543Z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                            <span class="sr-only">Facebook page</span>
+                        </a>
+                        <a href="https://www.instagram.com/colegsirgarandceredigion/" class="text-body hover:text-heading ms-5">
+                            <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24"
+                                height="24" fill="white" viewBox="0 0 24 24">
+                                <path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/>
+                            </svg>
+                            <span class="sr-only">Twitter page</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
